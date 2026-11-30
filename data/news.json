@@ -1,7 +1,175 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27T00:09:15+00:00",
+  "updated_at": "2026-11-30T00:14:12+00:00",
   "briefings": [
+    {
+      "id": "manufacturing-ai-2026-11-30_00-14-14",
+      "category": "manufacturing-ai",
+      "category_label": "제조산업 AI",
+      "date": "2026-11-30",
+      "time": "09:14",
+      "published_at": "2026-11-30T00:14:12+00:00",
+      "items": [
+        {
+          "text": "[11/30 08:34] 인도 Ripik.ai, 1,400만 달러 시리즈B 유치…철강 비전 AI를 로봇·디지털 트윈으로 확장 — 카메라가 찾은 결함을 로봇이 직접 보정하는 구조로 가면 검사와 조치 사이 시간이 사라지는데, 우리 라인은 건조 전후 트레이 상태를 육안 확인한 뒤 사람이 반출하는 단계라 같은 연결이 붙을 지점이 남아 있습니다(적용 기업 수는 회사 발표, 그 외 정량 성과 없음).",
+          "links": [
+            {
+              "label": "Business Standard",
+              "url": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html"
+            }
+          ]
+        },
+        {
+          "text": "[11/29 15:00] 귀뚜라미범양, 비개발자 '바이브코딩'으로 냉각탑 엔지니어링 툴 13종 개발…관련 업무시간 80% 감소 — 백연 조건 검토 1~2일→10분, 성능 판정 3~4일→1시간, 동절기 2,160건 자동 분석, 공개 프로그램 대조 오차 ±0.5% — 냉각탑 성능 판정은 표준 계산과 기상데이터 반복 처리라서 이 반복을 도구로 옮기면 엔지니어가 이상 판단에 쓸 시간이 남고, 우리 냉동기·냉각탑도 PLC 트렌드와 외기 데이터로 같은 계산 툴을 만들 수 있습니다.",
+          "links": [
+            {
+              "label": "전자신문",
+              "url": "https://etnews.com/20261127000156"
+            }
+          ]
+        },
+        {
+          "text": "[11/29 17:32] 유유제약, AI 비전 검사·로봇으로 포장 7공정 자동화…매출원가율 61%→50% (회사 발표) — 1인당 생산성 2.7배, 불량률 0.4%→0.2%, 일련번호 확인 25분→3분 — 다품종 소량 생산에서 문서·검사 반복이 원가를 키우므로 검사 자동화와 기록 전산화를 함께 밀어야 원가율이 내려가는데, 동결건조 커피도 배치 추적과 품질 기록이 원가의 상당 부분을 차지해 같은 순서가 유효합니다.",
+          "links": [
+            {
+              "label": "한국경제",
+              "url": "https://www.hankyung.com/article/2026112971871"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 06:02] 아티웰스, 기존 엑셀 그대로 두고 작업지시·실적만 전산화…관리자 하루 2시간 절감 기대 (회사 전망) — 엑셀 업로드 시 AI가 DB로 정리, 현장 터치모니터로 지시 전달, 경북 18개 기업 구축·내년 100개 목표 — ERP 교체 없이 인터페이스만 디지털화하면 현장 저항이 낮아 도입이 빨라지는데, 교대조 생산실적과 건조 배치 기록을 수기·엑셀로 관리하는 구간이 있다면 같은 방식이 곧 적용됩니다.",
+          "links": [
+            {
+              "label": "매일경제",
+              "url": "https://www.mk.co.kr/news/society/12221249"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 00:02] 강원TP·큐센텍, 통신 없는 노후 설비에 전류분석장치·IoT 게이트웨이 부착…열처리 불량률 43% 감소 — 8.07%→4.56%, 월 재고 1억8,000만→1억2,200만 원, MQTT 기반 통합관제, AI 균열 탐지 정확도 92.7% — 설비 상태 데이터가 없던 공장도 전류·알람 신호를 읽는 것만으로 이상 감시가 가능해져 야간·주말 당직 확인이 사라지는데, CONRAD 500 XL 주변처럼 통신 포트가 제한된 진공펌프·냉동기에 같은 신호 수집을 붙일 수 있습니다.",
+          "links": [
+            {
+              "label": "강원도민일보",
+              "url": "https://www.kado.net/news/articleView.html?idxno=2088004"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[11/30 08:34] 인도 Ripik.ai, 1,400만 달러 시리즈B 유치…철강 비전 AI를 로봇·디지털 트윈으로 확장 — 카메라가 찾은 결함을 로봇이 직접 보정하는 구조로 가면 검사와 조치 사이 시간이 사라지는데, 우리 라인은 건조 전후 트레이 상태를 육안 확인한 뒤 사람이 반출하는 단계라 같은 연결이 붙을 지점이 남아 있습니다(적용 기업 수는 회사 발표, 그 외 정량 성과 없음). [Business Standard](https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html)\n[11/29 15:00] 귀뚜라미범양, 비개발자 '바이브코딩'으로 냉각탑 엔지니어링 툴 13종 개발…관련 업무시간 80% 감소 — 백연 조건 검토 1~2일→10분, 성능 판정 3~4일→1시간, 동절기 2,160건 자동 분석, 공개 프로그램 대조 오차 ±0.5% — 냉각탑 성능 판정은 표준 계산과 기상데이터 반복 처리라서 이 반복을 도구로 옮기면 엔지니어가 이상 판단에 쓸 시간이 남고, 우리 냉동기·냉각탑도 PLC 트렌드와 외기 데이터로 같은 계산 툴을 만들 수 있습니다. [전자신문](https://etnews.com/20261127000156)\n[11/29 17:32] 유유제약, AI 비전 검사·로봇으로 포장 7공정 자동화…매출원가율 61%→50% (회사 발표) — 1인당 생산성 2.7배, 불량률 0.4%→0.2%, 일련번호 확인 25분→3분 — 다품종 소량 생산에서 문서·검사 반복이 원가를 키우므로 검사 자동화와 기록 전산화를 함께 밀어야 원가율이 내려가는데, 동결건조 커피도 배치 추적과 품질 기록이 원가의 상당 부분을 차지해 같은 순서가 유효합니다. [한국경제](https://www.hankyung.com/article/2026112971871)\n[11/30 06:02] 아티웰스, 기존 엑셀 그대로 두고 작업지시·실적만 전산화…관리자 하루 2시간 절감 기대 (회사 전망) — 엑셀 업로드 시 AI가 DB로 정리, 현장 터치모니터로 지시 전달, 경북 18개 기업 구축·내년 100개 목표 — ERP 교체 없이 인터페이스만 디지털화하면 현장 저항이 낮아 도입이 빨라지는데, 교대조 생산실적과 건조 배치 기록을 수기·엑셀로 관리하는 구간이 있다면 같은 방식이 곧 적용됩니다. [매일경제](https://www.mk.co.kr/news/society/12221249)\n[11/30 00:02] 강원TP·큐센텍, 통신 없는 노후 설비에 전류분석장치·IoT 게이트웨이 부착…열처리 불량률 43% 감소 — 8.07%→4.56%, 월 재고 1억8,000만→1억2,200만 원, MQTT 기반 통합관제, AI 균열 탐지 정확도 92.7% — 설비 상태 데이터가 없던 공장도 전류·알람 신호를 읽는 것만으로 이상 감시가 가능해져 야간·주말 당직 확인이 사라지는데, CONRAD 500 XL 주변처럼 통신 포트가 제한된 진공펌프·냉동기에 같은 신호 수집을 붙일 수 있습니다. [강원도민일보](https://www.kado.net/news/articleView.html?idxno=2088004)"
+    },
+    {
+      "id": "maintenance-automation-2026-11-30_00-14-14",
+      "category": "maintenance-automation",
+      "category_label": "설비보전·자동화",
+      "date": "2026-11-30",
+      "time": "09:14",
+      "published_at": "2026-11-30T00:14:12+00:00",
+      "items": [
+        {
+          "text": "[11/29 13:55] 로아스, 음향 AI로 0.8초 만에 이상소음 위치 판정…LG전자 15개 라인·현대트랜시스 적용 — 3차원 빔포밍 4,000개 음향 매트릭스, 정확도 99%·누적 매출 40억 원(회사 발표), ARQOS는 로봇·드론에 음향·열화상 센서를 태워 에코프로비엠·포스코퓨처엠 공급 확정 — 마이크 배열로 발생 위치를 특정하면 진동 센서를 붙이기 어려운 회전부도 비접촉으로 이상을 잡을 수 있어, 진공펌프·냉동 압축기의 베어링·밸브 이상을 센서 추가 없이 감시하는 대안이 됩니다.",
+          "links": [
+            {
+              "label": "이데일리",
+              "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01699046645650640"
+            }
+          ]
+        },
+        {
+          "text": "[11/29 17:39] 포스코DX·노조미네트웍스, OT/IoT 보안 협력…자산 가시화·취약점 분석·이상행위 탐지를 포스마스터에 결합 — 설비·통신 흐름 모니터링 결과를 공정·제어 맥락과 연결해 위험 우선순위를 매기는 구조 — OT 사고는 정보 유출보다 설비 정지로 이어지므로 제어 계통을 아는 쪽이 위험도를 판단해야 하는데, WinCC·PLC 네트워크가 외부 원격지원과 연결된 현장이라면 자산 목록과 이상 트래픽 감시가 먼저 갖춰져야 합니다(정량 성과 없음).",
+          "links": [
+            {
+              "label": "경북일보",
+              "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092456"
+            }
+          ]
+        },
+        {
+          "text": "[11/29 19:53] AutomationML, 2027년 1월 1일 OPC Foundation으로 통합…설계·시운전 정보를 운전·보전까지 유지 — IEC 62714 표준, OPC UA 회원 1,010개, 11월 25일 SPS 2026에서 발표, XSLT 매핑과 통합 전략 3종은 실험실 규모 검증 — 설계 단계의 태그·계층 정보가 운전 단계에서 다시 입력되지 않으면 보전 이력이 설비 구조와 어긋나는데, CONRAD 500 XL 도면·태그와 WinCC 태그를 따로 관리하고 있다면 같은 표준이 두 체계를 맞추는 기준이 됩니다(정량 성과 없음).",
+          "links": [
+            {
+              "label": "MarketScale",
+              "url": "https://marketscale.com/industries/industrial-iot/automationml-joins-the-opc-foundation-to-carry-engineering-data-past-commissioning"
+            }
+          ]
+        },
+        {
+          "text": "[11/29 10:21] AGV 실시간 스케줄링 벤치마크 공개…대칭 배치는 라운드로빈, 비대칭 배치는 PPO가 우세 — 10·20대, 45초 마감, 대칭에서 라운드로빈이 PPO보다 처리량 1.1% 높음, 비대칭에서 라운드로빈 지연 300% 급증·PPO 가중점수 28.9% 높음, 최단시간 휴리스틱은 대규모에서 실시간성 지표 1.0 초과 — 중앙 관제가 모든 배차를 계산하는 구조라 레이아웃이 비대칭이면 단순 규칙이 병목을 만들므로, AGV·AMR로 원료와 완제품을 옮기는 구간을 설계할 때 배차 규칙을 레이아웃 대칭성부터 보고 고르는 근거가 됩니다.",
+          "links": [
+            {
+              "label": "Bioengineer.org",
+              "url": "https://bioengineer.org/benchmarking-framework-identifies-optimal-real-time-scheduling-algorithms-for-automated-guided-vehicles/"
+            }
+          ]
+        },
+        {
+          "text": "[11/29 12:39] 한전KPS, 광양바이오매스발전소에 4족 보행 로봇·스마트글라스·AI 정비 가이드 실증 추진 (11/20 협약) — 운영데이터 기반 설비 진단·정비 고도화, 설비정보 조회·원격 전문가 지원 — 정비원이 현장에서 이력과 절차를 바로 조회하면 정지 시간이 줄고 위험구역은 로봇이 대신 도는데, 고온·고진공 구역 정기 점검을 사람이 도는 구조라면 같은 조합을 우리 점검 주기에 넣을 수 있는지 검토 항목입니다(정량 성과 없음).",
+          "links": [
+            {
+              "label": "에너지타임즈",
+              "url": "https://www.energytimes.kr/news/articleView.html?idxno=71612"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[11/29 13:55] 로아스, 음향 AI로 0.8초 만에 이상소음 위치 판정…LG전자 15개 라인·현대트랜시스 적용 — 3차원 빔포밍 4,000개 음향 매트릭스, 정확도 99%·누적 매출 40억 원(회사 발표), ARQOS는 로봇·드론에 음향·열화상 센서를 태워 에코프로비엠·포스코퓨처엠 공급 확정 — 마이크 배열로 발생 위치를 특정하면 진동 센서를 붙이기 어려운 회전부도 비접촉으로 이상을 잡을 수 있어, 진공펌프·냉동 압축기의 베어링·밸브 이상을 센서 추가 없이 감시하는 대안이 됩니다. [이데일리](https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01699046645650640)\n[11/29 17:39] 포스코DX·노조미네트웍스, OT/IoT 보안 협력…자산 가시화·취약점 분석·이상행위 탐지를 포스마스터에 결합 — 설비·통신 흐름 모니터링 결과를 공정·제어 맥락과 연결해 위험 우선순위를 매기는 구조 — OT 사고는 정보 유출보다 설비 정지로 이어지므로 제어 계통을 아는 쪽이 위험도를 판단해야 하는데, WinCC·PLC 네트워크가 외부 원격지원과 연결된 현장이라면 자산 목록과 이상 트래픽 감시가 먼저 갖춰져야 합니다(정량 성과 없음). [경북일보](https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092456)\n[11/29 19:53] AutomationML, 2027년 1월 1일 OPC Foundation으로 통합…설계·시운전 정보를 운전·보전까지 유지 — IEC 62714 표준, OPC UA 회원 1,010개, 11월 25일 SPS 2026에서 발표, XSLT 매핑과 통합 전략 3종은 실험실 규모 검증 — 설계 단계의 태그·계층 정보가 운전 단계에서 다시 입력되지 않으면 보전 이력이 설비 구조와 어긋나는데, CONRAD 500 XL 도면·태그와 WinCC 태그를 따로 관리하고 있다면 같은 표준이 두 체계를 맞추는 기준이 됩니다(정량 성과 없음). [MarketScale](https://marketscale.com/industries/industrial-iot/automationml-joins-the-opc-foundation-to-carry-engineering-data-past-commissioning)\n[11/29 10:21] AGV 실시간 스케줄링 벤치마크 공개…대칭 배치는 라운드로빈, 비대칭 배치는 PPO가 우세 — 10·20대, 45초 마감, 대칭에서 라운드로빈이 PPO보다 처리량 1.1% 높음, 비대칭에서 라운드로빈 지연 300% 급증·PPO 가중점수 28.9% 높음, 최단시간 휴리스틱은 대규모에서 실시간성 지표 1.0 초과 — 중앙 관제가 모든 배차를 계산하는 구조라 레이아웃이 비대칭이면 단순 규칙이 병목을 만들므로, AGV·AMR로 원료와 완제품을 옮기는 구간을 설계할 때 배차 규칙을 레이아웃 대칭성부터 보고 고르는 근거가 됩니다. [Bioengineer.org](https://bioengineer.org/benchmarking-framework-identifies-optimal-real-time-scheduling-algorithms-for-automated-guided-vehicles/)\n[11/29 12:39] 한전KPS, 광양바이오매스발전소에 4족 보행 로봇·스마트글라스·AI 정비 가이드 실증 추진 (11/20 협약) — 운영데이터 기반 설비 진단·정비 고도화, 설비정보 조회·원격 전문가 지원 — 정비원이 현장에서 이력과 절차를 바로 조회하면 정지 시간이 줄고 위험구역은 로봇이 대신 도는데, 고온·고진공 구역 정기 점검을 사람이 도는 구조라면 같은 조합을 우리 점검 주기에 넣을 수 있는지 검토 항목입니다(정량 성과 없음). [에너지타임즈](https://www.energytimes.kr/news/articleView.html?idxno=71612)"
+    },
+    {
+      "id": "freeze-drying-equipment-2026-11-30_00-14-14",
+      "category": "freeze-drying-equipment",
+      "category_label": "동결건조·핵심 설비",
+      "date": "2026-11-30",
+      "time": "09:14",
+      "published_at": "2026-11-30T00:14:12+00:00",
+      "items": [
+        {
+          "text": "[11/30 02:21] 진공동결건조를 열풍·히트펌프·마이크로파 진공건조와 비교한 연구…수분 4.24%·수분활성 0.21로 최저 — -40°C 12시간 예비동결 후 10 Pa·선반 20°C에서 5일, 총페놀 9.73 mg GAE/g, 플라보노이드가 페놀 성분의 71% — 수분활성이 낮을수록 저장 중 효소·미생물 변패가 억제되므로 색과 기능성 보존이 중요한 분말은 FD가 유리하지만 5일 공정이 원가를 만들며, 커피 FD도 동결·1차·2차건조의 압력과 선반온도를 같은 방식으로 다시 맞춰 볼 여지가 있습니다.",
+          "links": [
+            {
+              "label": "Bioengineer.org",
+              "url": "https://bioengineer.org/freeze-drying-preserves-antioxidants-and-lightness-in-cactus-cladode-powders/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 07:20] 태양광 보조 3모드 복합냉동, 저온저장에서 하루 12~16 kWh 절감 — 4×3×2.5 m 저장고 모델, 이젝터·압축·하이브리드 자동 전환, 고온저장 6~9 kWh — 압축기 부하를 태양열 이젝터가 나눠 가지면 응축부하가 줄어 전력이 빠지는데, 우리 냉동기 콘덴서 부하가 여름 피크를 만든다면 같은 부하 분담 논리를 적용할 수 있고 다만 열원 온도와 냉매 조건이 맞아야 합니다.",
+          "links": [
+            {
+              "label": "Refindustry",
+              "url": "https://refindustry.com/news/solar-assisted-refrigeration-study-in-china-shows-cold-storage-energy-savings/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 07:30] R152a/DMF 흡수식 냉동 프로토타입, 데이터센터 폐열로 62.1 kW 냉방 — 열원 56~66°C에서 TCOP 0.44→0.59, 132 kW급 랙 기준 연 90,700 kWh 절감·PUE 1.068→1.047은 시나리오 추정 — 60°C대 폐열을 구동열로 쓰면 압축식보다 전기 소비가 적어지는데, 진공펌프·냉동기에서 나오는 폐열의 온도대가 60°C 근처라면 냉방이나 예열로 돌릴 수 있는지 실측으로 확인할 항목입니다.",
+          "links": [
+            {
+              "label": "Refindustry",
+              "url": "https://refindustry.com/news/absorption-cooling-prototype-converts-data-center-waste-heat-into-cooling/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 07:40] UNEP, 냉매 폐기물 국경 이동 지침 발표…몬트리올 의정서·바젤 협약 적용 6단계 흐름도 — 사전통보동의(PIC) 4단계, 2025년 1월 1일 발효 전자폐기물 개정 반영, 칠러·제빙기 등 냉매 함유 설비 포함 — 사용 후 냉매를 폐기물로 분류하는 기준이 서면 회수·재생·처리 경로와 인계 서류가 의무가 되는데, 냉동기 냉매 교체·철거 때 회수량과 처리 경로를 남겨야 하는 이유가 여기에 있습니다.",
+          "links": [
+            {
+              "label": "Refindustry",
+              "url": "https://refindustry.com/news/unep-guide-addresses-cross-border-shipments-of-refrigerant-waste/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 08:30] Thermo King 아일랜드 골웨이 공장 50주년…5년간 R&D·자동화에 1억 유로 이상 투자 (회사 발표) — AGV·비전·로봇용접·환경시험 통합, 2021년 대비 탄소 90% 감소·재생전력 100%·태양광 2,000장 100만 kWh — 냉동기 조립은 누설·성능 시험이 병목이라 용접·검사·환경시험을 한 라인에 묶으면 시험 대기시간이 줄어드는데, 진공 누설 시험이 핵심인 동결건조 설비도 조립 후 시험 순서를 이 사례에 맞춰 바꿔 볼 수 있습니다.",
+          "links": [
+            {
+              "label": "Refindustry",
+              "url": "https://refindustry.com/news/thermo-king-marks-50-years-of-refrigeration-manufacturing-in-ireland/"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[11/30 02:21] 진공동결건조를 열풍·히트펌프·마이크로파 진공건조와 비교한 연구…수분 4.24%·수분활성 0.21로 최저 — -40°C 12시간 예비동결 후 10 Pa·선반 20°C에서 5일, 총페놀 9.73 mg GAE/g, 플라보노이드가 페놀 성분의 71% — 수분활성이 낮을수록 저장 중 효소·미생물 변패가 억제되므로 색과 기능성 보존이 중요한 분말은 FD가 유리하지만 5일 공정이 원가를 만들며, 커피 FD도 동결·1차·2차건조의 압력과 선반온도를 같은 방식으로 다시 맞춰 볼 여지가 있습니다. [Bioengineer.org](https://bioengineer.org/freeze-drying-preserves-antioxidants-and-lightness-in-cactus-cladode-powders/)\n[11/30 07:20] 태양광 보조 3모드 복합냉동, 저온저장에서 하루 12~16 kWh 절감 — 4×3×2.5 m 저장고 모델, 이젝터·압축·하이브리드 자동 전환, 고온저장 6~9 kWh — 압축기 부하를 태양열 이젝터가 나눠 가지면 응축부하가 줄어 전력이 빠지는데, 우리 냉동기 콘덴서 부하가 여름 피크를 만든다면 같은 부하 분담 논리를 적용할 수 있고 다만 열원 온도와 냉매 조건이 맞아야 합니다. [Refindustry](https://refindustry.com/news/solar-assisted-refrigeration-study-in-china-shows-cold-storage-energy-savings/)\n[11/30 07:30] R152a/DMF 흡수식 냉동 프로토타입, 데이터센터 폐열로 62.1 kW 냉방 — 열원 56~66°C에서 TCOP 0.44→0.59, 132 kW급 랙 기준 연 90,700 kWh 절감·PUE 1.068→1.047은 시나리오 추정 — 60°C대 폐열을 구동열로 쓰면 압축식보다 전기 소비가 적어지는데, 진공펌프·냉동기에서 나오는 폐열의 온도대가 60°C 근처라면 냉방이나 예열로 돌릴 수 있는지 실측으로 확인할 항목입니다. [Refindustry](https://refindustry.com/news/absorption-cooling-prototype-converts-data-center-waste-heat-into-cooling/)\n[11/30 07:40] UNEP, 냉매 폐기물 국경 이동 지침 발표…몬트리올 의정서·바젤 협약 적용 6단계 흐름도 — 사전통보동의(PIC) 4단계, 2025년 1월 1일 발효 전자폐기물 개정 반영, 칠러·제빙기 등 냉매 함유 설비 포함 — 사용 후 냉매를 폐기물로 분류하는 기준이 서면 회수·재생·처리 경로와 인계 서류가 의무가 되는데, 냉동기 냉매 교체·철거 때 회수량과 처리 경로를 남겨야 하는 이유가 여기에 있습니다. [Refindustry](https://refindustry.com/news/unep-guide-addresses-cross-border-shipments-of-refrigerant-waste/)\n[11/30 08:30] Thermo King 아일랜드 골웨이 공장 50주년…5년간 R&D·자동화에 1억 유로 이상 투자 (회사 발표) — AGV·비전·로봇용접·환경시험 통합, 2021년 대비 탄소 90% 감소·재생전력 100%·태양광 2,000장 100만 kWh — 냉동기 조립은 누설·성능 시험이 병목이라 용접·검사·환경시험을 한 라인에 묶으면 시험 대기시간이 줄어드는데, 진공 누설 시험이 핵심인 동결건조 설비도 조립 후 시험 순서를 이 사례에 맞춰 바꿔 볼 수 있습니다. [Refindustry](https://refindustry.com/news/thermo-king-marks-50-years-of-refrigeration-manufacturing-in-ireland/)"
+    },
     {
       "id": "manufacturing-ai-2026-11-27_00-09-16",
       "category": "manufacturing-ai",
