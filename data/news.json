@@ -1,7 +1,175 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T00:14:12+00:00",
+  "updated_at": "2026-12-01T00:06:43+00:00",
   "briefings": [
+    {
+      "id": "manufacturing-ai-2026-12-01_00-06-44",
+      "category": "manufacturing-ai",
+      "category_label": "제조산업 AI",
+      "date": "2026-12-01",
+      "time": "09:06",
+      "published_at": "2026-12-01T00:06:43+00:00",
+      "items": [
+        {
+          "text": "[11/30 20:17] Catalyx, Viant Medical 생산라인의 품목 전환 검사에 AI 비전 검증 완료(발표 주장, 정량 성과 없음) — 고정 카메라가 정상 정리 상태와 달라진 지점을 표시하므로, 커피 포장 품목을 바꿀 때 이전 라벨·포장재가 남았는지 기록하면서 최종 재가동 승인은 작업자가 맡을 수 있습니다.",
+          "links": [
+            {
+              "label": "Catalyx·PR Newswire",
+              "url": "https://www.prnewswire.com/news-releases/catalyx-ai-powered-line-clearance-solution-validated-for-gmp-regulated-environments-302951860.html"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 15:37] 에코프로비엠, 한경협에서 양극재 소성 품질의 실시간 AI 예측 사례 공개(발표 주장, 정량 성과 없음) — 내부가 700~800℃이고 품질검사에 최대 6시간이 걸리는 공정에서 운전 데이터로 먼저 품질을 가늠한 방식이므로, CONRAD 500 XL에서도 챔버 압력·제품 온도 이력과 출구 수분 실측값을 연결해 검사 전 편차 경보를 검증할 수 있습니다.",
+          "links": [
+            {
+              "label": "뉴스핌",
+              "url": "https://newspim.com/news/view/20261130001088"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 15:00] Siemens, 로봇 그리퍼 설계·가상 검증·적층제조 준비를 AI로 연결해 시연(발표 주장, 정량 성과 없음) — 제작 전에 파지 형상과 로봇 장착부의 적합성을 확인하는 방식이라, 커피 포장 로봇의 그리퍼를 용기 규격별로 바꿀 때 실물 제작 전 간섭을 걸러낼 수 있습니다.",
+          "links": [
+            {
+              "label": "Metrology News",
+              "url": "https://metrology.news/siemens-combines-industrial-ai-and-am-for-adaptive-product-development-and-production/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 11:44] 포스코, 소결공정 AI 제어와 제강공정 원터치 자율조업 도입 추진(발표 주장, 정량 성과 없음) — 소결처럼 AI가 공정 제어에 관여하는 방식을 CONRAD 500 XL에 검토한다면, 챔버 압력·제품 온도의 허용 범위는 기존 PLC가 지키도록 하고 AI 권고가 그 범위를 벗어나는지부터 검증할 수 있습니다.",
+          "links": [
+            {
+              "label": "조선비즈",
+              "url": "https://biz.chosun.com/industry/company/2026/11/30/MOJAO7U5LFFHHIMGBLFYJMELNA/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 10:49] 코오롱베니트, 2027년 스마트공장 사업 상생기관 선정…참여 기업의 2개 이상 공정에 AI 적용 계획(발표 주장, 정량 성과 없음) — 생산·품질 데이터를 공정 간에 연결하는 사업이므로, 커피 과립화 조건과 건조 후 수분 검사 결과를 같은 로트로 묶어야 어느 공정에서 편차가 시작됐는지 추적할 수 있습니다.",
+          "links": [
+            {
+              "label": "머니투데이",
+              "url": "https://www.mt.co.kr/tech/2026/11/30/2026113010482838708"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[11/30 20:17] Catalyx, Viant Medical 생산라인의 품목 전환 검사에 AI 비전 검증 완료(발표 주장, 정량 성과 없음) — 고정 카메라가 정상 정리 상태와 달라진 지점을 표시하므로, 커피 포장 품목을 바꿀 때 이전 라벨·포장재가 남았는지 기록하면서 최종 재가동 승인은 작업자가 맡을 수 있습니다. [Catalyx·PR Newswire](https://www.prnewswire.com/news-releases/catalyx-ai-powered-line-clearance-solution-validated-for-gmp-regulated-environments-302951860.html)\n[11/30 15:37] 에코프로비엠, 한경협에서 양극재 소성 품질의 실시간 AI 예측 사례 공개(발표 주장, 정량 성과 없음) — 내부가 700~800℃이고 품질검사에 최대 6시간이 걸리는 공정에서 운전 데이터로 먼저 품질을 가늠한 방식이므로, CONRAD 500 XL에서도 챔버 압력·제품 온도 이력과 출구 수분 실측값을 연결해 검사 전 편차 경보를 검증할 수 있습니다. [뉴스핌](https://newspim.com/news/view/20261130001088)\n[11/30 15:00] Siemens, 로봇 그리퍼 설계·가상 검증·적층제조 준비를 AI로 연결해 시연(발표 주장, 정량 성과 없음) — 제작 전에 파지 형상과 로봇 장착부의 적합성을 확인하는 방식이라, 커피 포장 로봇의 그리퍼를 용기 규격별로 바꿀 때 실물 제작 전 간섭을 걸러낼 수 있습니다. [Metrology News](https://metrology.news/siemens-combines-industrial-ai-and-am-for-adaptive-product-development-and-production/)\n[11/30 11:44] 포스코, 소결공정 AI 제어와 제강공정 원터치 자율조업 도입 추진(발표 주장, 정량 성과 없음) — 소결처럼 AI가 공정 제어에 관여하는 방식을 CONRAD 500 XL에 검토한다면, 챔버 압력·제품 온도의 허용 범위는 기존 PLC가 지키도록 하고 AI 권고가 그 범위를 벗어나는지부터 검증할 수 있습니다. [조선비즈](https://biz.chosun.com/industry/company/2026/11/30/MOJAO7U5LFFHHIMGBLFYJMELNA/)\n[11/30 10:49] 코오롱베니트, 2027년 스마트공장 사업 상생기관 선정…참여 기업의 2개 이상 공정에 AI 적용 계획(발표 주장, 정량 성과 없음) — 생산·품질 데이터를 공정 간에 연결하는 사업이므로, 커피 과립화 조건과 건조 후 수분 검사 결과를 같은 로트로 묶어야 어느 공정에서 편차가 시작됐는지 추적할 수 있습니다. [머니투데이](https://www.mt.co.kr/tech/2026/11/30/2026113010482838708)"
+    },
+    {
+      "id": "maintenance-automation-2026-12-01_00-06-44",
+      "category": "maintenance-automation",
+      "category_label": "설비보전·자동화",
+      "date": "2026-12-01",
+      "time": "09:06",
+      "published_at": "2026-12-01T00:06:43+00:00",
+      "items": [
+        {
+          "text": "[12/01 02:02] ABB, 중국 Gold East Paper 제지라인 구동장치 60대와 정류부 8개를 계획정지 6일 안에 교체·시운전(발표 주장) — 단종된 구동부와 제어기를 교체하면서 쓸 수 있는 모터·케이블은 남겼으므로, 우리 진공펌프·냉동기 구동부 갱신에서도 기존 자산의 재사용 범위를 정하고 새 제어기와의 연동을 정지 전에 검증하면 정지 중 작업을 줄일 수 있습니다.",
+          "links": [
+            {
+              "label": "Control Global",
+              "url": "https://www.controlglobal.com/industry-news/news/55421873/abb-abb-modernizes-chinas-gold-east-paper-three-decade-old-drive-system"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 22:02] PIA·Siemens, 암베르크 공장에서 릴레이 부품 공급용 휴머노이드 실증(발표 주장: 왕복 작업에 6분 배정, 정량 성과 없음) — 설비의 자재 요청 신호와 로봇의 기동·정지 연동이 아직 남아 있어, 우리 포장재 공급 자동화도 이동 속도보다 PLC 요청 신호에 맞춰 생산라인이 자재 부족 없이 돌아가는지 먼저 검증할 수 있습니다.",
+          "links": [
+            {
+              "label": "PIA Automation·GlobeNewswire",
+              "url": "https://www.globenewswire.com/news-release/2026/11/30/3411898/0/en/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturing-with-siemens.html"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 13:46] 깨끗한나라, 청주공장 제지 포머에 무선 진동·온도 센서 20개 설치(자체 실증 발표 주장: 이상 탐지율 98.13%, 현장 점검 약 2.7시간→약 2분) — 센서가 이상 징후가 있는 롤·베어링을 먼저 골라낸 사례라, 우리도 진공펌프와 냉동 압축기의 정상 진동·온도를 운전 상태별로 기록해 순회점검 우선순위를 정할 수 있습니다.",
+          "links": [
+            {
+              "label": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261130_0003888847"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 13:25] 현대차·기아, 열화상 카메라와 공기 분석 센서를 단 순찰로봇 모베드 양산 1호 인도(정량 성과 없음) — 이동 중 얻은 계측값을 관제 화면에 모으는 구조라, 우리 기계실에서도 냉동기 모터처럼 고정 온도센서가 없는 지점의 발열을 순회 기록으로 보완할 수 있습니다.",
+          "links": [
+            {
+              "label": "더트래커",
+              "url": "https://thetracker.co.kr/View.aspx?No=4335809"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 11:18] 한국전력정보, 철강·시멘트·식품 생산라인에서 MW급 전동설비 자동 수요반응 실증 착수(발표 주장, 정량 성과 없음) — 설비를 일괄 차단하지 않고 공정 제약 안에서 부하를 조절하는 방식이므로, 우리 공장에서는 챔버 진공과 냉동 온도를 유지해야 하는 부하를 먼저 제외하고 나머지 전동설비의 가변 운전 범위를 검증할 수 있습니다.",
+          "links": [
+            {
+              "label": "전기신문",
+              "url": "https://www.electimes.com/news/articleView.html?idxno=375457"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[12/01 02:02] ABB, 중국 Gold East Paper 제지라인 구동장치 60대와 정류부 8개를 계획정지 6일 안에 교체·시운전(발표 주장) — 단종된 구동부와 제어기를 교체하면서 쓸 수 있는 모터·케이블은 남겼으므로, 우리 진공펌프·냉동기 구동부 갱신에서도 기존 자산의 재사용 범위를 정하고 새 제어기와의 연동을 정지 전에 검증하면 정지 중 작업을 줄일 수 있습니다. [Control Global](https://www.controlglobal.com/industry-news/news/55421873/abb-abb-modernizes-chinas-gold-east-paper-three-decade-old-drive-system)\n[11/30 22:02] PIA·Siemens, 암베르크 공장에서 릴레이 부품 공급용 휴머노이드 실증(발표 주장: 왕복 작업에 6분 배정, 정량 성과 없음) — 설비의 자재 요청 신호와 로봇의 기동·정지 연동이 아직 남아 있어, 우리 포장재 공급 자동화도 이동 속도보다 PLC 요청 신호에 맞춰 생산라인이 자재 부족 없이 돌아가는지 먼저 검증할 수 있습니다. [PIA Automation·GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/30/3411898/0/en/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturing-with-siemens.html)\n[11/30 13:46] 깨끗한나라, 청주공장 제지 포머에 무선 진동·온도 센서 20개 설치(자체 실증 발표 주장: 이상 탐지율 98.13%, 현장 점검 약 2.7시간→약 2분) — 센서가 이상 징후가 있는 롤·베어링을 먼저 골라낸 사례라, 우리도 진공펌프와 냉동 압축기의 정상 진동·온도를 운전 상태별로 기록해 순회점검 우선순위를 정할 수 있습니다. [뉴시스](https://www.newsis.com/view/NISX20261130_0003888847)\n[11/30 13:25] 현대차·기아, 열화상 카메라와 공기 분석 센서를 단 순찰로봇 모베드 양산 1호 인도(정량 성과 없음) — 이동 중 얻은 계측값을 관제 화면에 모으는 구조라, 우리 기계실에서도 냉동기 모터처럼 고정 온도센서가 없는 지점의 발열을 순회 기록으로 보완할 수 있습니다. [더트래커](https://thetracker.co.kr/View.aspx?No=4335809)\n[11/30 11:18] 한국전력정보, 철강·시멘트·식품 생산라인에서 MW급 전동설비 자동 수요반응 실증 착수(발표 주장, 정량 성과 없음) — 설비를 일괄 차단하지 않고 공정 제약 안에서 부하를 조절하는 방식이므로, 우리 공장에서는 챔버 진공과 냉동 온도를 유지해야 하는 부하를 먼저 제외하고 나머지 전동설비의 가변 운전 범위를 검증할 수 있습니다. [전기신문](https://www.electimes.com/news/articleView.html?idxno=375457)"
+    },
+    {
+      "id": "freeze-drying-equipment-2026-12-01_00-06-44",
+      "category": "freeze-drying-equipment",
+      "category_label": "동결건조·핵심 설비",
+      "date": "2026-12-01",
+      "time": "09:06",
+      "published_at": "2026-12-01T00:06:43+00:00",
+      "items": [
+        {
+          "text": "[12/01 01:03] GRADE Refrigeration, 모로코 수산가공장에 암모니아 급속동결·저장·공정냉각 설비 설치(발표 주장: 초기 목표 8시간 대비 동결 6시간) — 수산물의 동결 시간은 커피에 그대로 적용할 수 없으므로, 우리 현장에서는 커피 얼음의 목표 온도와 과립화 투입 상태를 함께 확인해야 동결 사이클을 줄여도 후단 품질이 유지되는지 판단할 수 있습니다.",
+          "links": [
+            {
+              "label": "NaturalRefrigerants.com",
+              "url": "https://naturalrefrigerants.com/news/ammonia-system-installed-in-moroccan-seafood-processing-facility/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 21:02] Refra, 덴마크 Topsoe 시험시설에 대당 593.7 kW급 R290 냉동기 2대 납품(정량 성과 없음) — 각 냉동기가 독립 냉매회로 4개와 인버터 압축기 4개로 구성돼 있어, 우리 냉동설비를 갱신할 때도 한 회로를 정비로 격리한 상태에서 남은 회로가 필수 냉동부하를 감당하는지 비교할 수 있습니다.",
+          "links": [
+            {
+              "label": "NaturalRefrigerants.com",
+              "url": "https://naturalrefrigerants.com/news/refra-delivers-two-r290-chillers-for-a-cooling-system-in-denmark-laboratory/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 19:36] Howden, 중동 LNG 사업에 22.8 MW급 R290 냉동기 납품(납품 사양: 물 유량 2,110 m³/h, 정량 성과 없음) — LNG용 용량을 커피 공정에 직접 대입할 수는 없지만, 가변속 압축기를 쓰는 구성이라 우리 설비도 최대 냉동능력과 별도로 저부하에서 유량·출구 온도를 얼마나 안정적으로 유지하는지 비교할 수 있습니다.",
+          "links": [
+            {
+              "label": "NaturalRefrigerants.com",
+              "url": "https://naturalrefrigerants.com/news/howden-delivers-22-8mw-propane-chiller-for-middle-east-lng-project/"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 19:19] GEA, 인도 Vintage Coffee 신공장에 연속식 CONRAD와 추출·농축·동결·과립화·냉동·제어 설비 공급(발표 주장: 계획 생산능력 약 6,000톤/년, 정량 성과 없음) — 농축액을 발포·동결한 뒤 분쇄·체질해 건조기에 넣는 구성이어서, CONRAD 500 XL의 출구 수분이 흔들릴 때 챔버 압력만 보지 않고 투입 과립의 입도와 트레이 적재 상태도 함께 확인할 근거가 됩니다.",
+          "links": [
+            {
+              "label": "GEA·MarketScreener",
+              "url": "https://www.marketscreener.com/news/gea-supplies-complete-process-line-for-vintage-coffeea-s-move-into-the-premium-freeze-dried-coffe-ce7851dedd8ff123"
+            }
+          ]
+        },
+        {
+          "text": "[11/30 09:16] 디티에스, 카타르 탄소포집·미국 공기분리 설비용 공랭식 열교환기 수주(발표 주장: 두 계약 합계 약 1,340만 달러, 정량 성과 없음) — 외기로 압축열을 빼는 장치여서 동결건조기 저온 냉동단과 직접 접점은 없지만, 냉동기 방열부를 공랭식으로 바꿀 경우에는 냉각수 절감과 여름철 최고 외기에서의 방열능력을 함께 따져야 합니다.",
+          "links": [
+            {
+              "label": "뉴스핌",
+              "url": "https://newspim.com/news/view/20261130000205"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[12/01 01:03] GRADE Refrigeration, 모로코 수산가공장에 암모니아 급속동결·저장·공정냉각 설비 설치(발표 주장: 초기 목표 8시간 대비 동결 6시간) — 수산물의 동결 시간은 커피에 그대로 적용할 수 없으므로, 우리 현장에서는 커피 얼음의 목표 온도와 과립화 투입 상태를 함께 확인해야 동결 사이클을 줄여도 후단 품질이 유지되는지 판단할 수 있습니다. [NaturalRefrigerants.com](https://naturalrefrigerants.com/news/ammonia-system-installed-in-moroccan-seafood-processing-facility/)\n[11/30 21:02] Refra, 덴마크 Topsoe 시험시설에 대당 593.7 kW급 R290 냉동기 2대 납품(정량 성과 없음) — 각 냉동기가 독립 냉매회로 4개와 인버터 압축기 4개로 구성돼 있어, 우리 냉동설비를 갱신할 때도 한 회로를 정비로 격리한 상태에서 남은 회로가 필수 냉동부하를 감당하는지 비교할 수 있습니다. [NaturalRefrigerants.com](https://naturalrefrigerants.com/news/refra-delivers-two-r290-chillers-for-a-cooling-system-in-denmark-laboratory/)\n[11/30 19:36] Howden, 중동 LNG 사업에 22.8 MW급 R290 냉동기 납품(납품 사양: 물 유량 2,110 m³/h, 정량 성과 없음) — LNG용 용량을 커피 공정에 직접 대입할 수는 없지만, 가변속 압축기를 쓰는 구성이라 우리 설비도 최대 냉동능력과 별도로 저부하에서 유량·출구 온도를 얼마나 안정적으로 유지하는지 비교할 수 있습니다. [NaturalRefrigerants.com](https://naturalrefrigerants.com/news/howden-delivers-22-8mw-propane-chiller-for-middle-east-lng-project/)\n[11/30 19:19] GEA, 인도 Vintage Coffee 신공장에 연속식 CONRAD와 추출·농축·동결·과립화·냉동·제어 설비 공급(발표 주장: 계획 생산능력 약 6,000톤/년, 정량 성과 없음) — 농축액을 발포·동결한 뒤 분쇄·체질해 건조기에 넣는 구성이어서, CONRAD 500 XL의 출구 수분이 흔들릴 때 챔버 압력만 보지 않고 투입 과립의 입도와 트레이 적재 상태도 함께 확인할 근거가 됩니다. [GEA·MarketScreener](https://www.marketscreener.com/news/gea-supplies-complete-process-line-for-vintage-coffeea-s-move-into-the-premium-freeze-dried-coffe-ce7851dedd8ff123)\n[11/30 09:16] 디티에스, 카타르 탄소포집·미국 공기분리 설비용 공랭식 열교환기 수주(발표 주장: 두 계약 합계 약 1,340만 달러, 정량 성과 없음) — 외기로 압축열을 빼는 장치여서 동결건조기 저온 냉동단과 직접 접점은 없지만, 냉동기 방열부를 공랭식으로 바꿀 경우에는 냉각수 절감과 여름철 최고 외기에서의 방열능력을 함께 따져야 합니다. [뉴스핌](https://newspim.com/news/view/20261130000205)"
+    },
     {
       "id": "manufacturing-ai-2026-11-30_00-14-14",
       "category": "manufacturing-ai",
