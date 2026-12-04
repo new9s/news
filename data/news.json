@@ -1,7 +1,175 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:07:50+00:00",
+  "updated_at": "2026-12-04T00:09:21+00:00",
   "briefings": [
+    {
+      "id": "manufacturing-ai-2026-12-04_00-09-22",
+      "category": "manufacturing-ai",
+      "category_label": "제조산업 AI",
+      "date": "2026-12-04",
+      "time": "09:09",
+      "published_at": "2026-12-04T00:09:21+00:00",
+      "items": [
+        {
+          "text": "[12/04 01:45] AMA, 팔레트 컨베이어 막힘을 영상으로 기록하는 AI 공개(발표 주장·정량 성과 없음) — 막힌 시각과 지속시간을 영상으로 남기므로, 커피 포장 이송라인에서도 PLC 정지 로그와 영상을 맞춰 보면 작업자 개입과 설비 자체 정지를 구분할 수 있습니다.",
+          "links": [
+            {
+              "label": "AMA 공시",
+              "url": "https://webdisclosure.com/press-release/ama-corporation-epa-alama-ama-unveils-xperteye-monitoring-station-bringing-artificial-intelligence-to-industrial-performance-tDZf5V2YJdg"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 15:00] 중기부, 2027년 중소제조 피지컬 AI 실증 예산 1,728억 원 신설(정량 성과 없음) — 수작업 공정과 위험·유해 공정 실증에 각각 400억 원이 배정돼, 커피 포장 후 박스 적재처럼 작업 범위와 반복 횟수가 명확한 공정부터 현장 실증 후보로 검토할 수 있습니다.",
+          "links": [
+            {
+              "label": "뉴스1",
+              "url": "https://news1.kr/industry/sb-founded/6375144"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 14:00] 창원 삼송, 2026년 9월 양산을 시작한 AI 조립라인의 불량률이 기존 1.04%에서 0.34%로 하락 — 조립 전 규격이 다른 볼트를 걸러내고 조립 후 다시 검사한 사례로, 커피 포장에서도 투입 전 자재 규격과 밀봉 후 외관을 나눠 검사하면 불량이 유입된 단계를 좁힐 수 있습니다.",
+          "links": [
+            {
+              "label": "전자신문",
+              "url": "https://www.etnews.com/20261202000533"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 12:56] 중국 완샹 정밀공장, 휠허브 베어링을 0.5초마다 AI로 검사하고 불량품 자동 배출 — 개별 불량품은 바로 빼내되 라인 정지는 사람이 승인하는 구조여서, 커피 포장에서도 단품 배출과 반복 불량에 따른 라인 정지의 판단 기준을 분리할 수 있습니다.",
+          "links": [
+            {
+              "label": "CGTN",
+              "url": "https://news.cgtn.com/news/2026-12-03/As-AI-makes-decisions-for-factories-who-keeps-it-in-check--1SzgfOwElig/share_amp.html"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 11:20] 현대차 울산EV공장 준공, 차체 표면의 약 15㎛ 결함을 비전으로 검출해 자동 보정(발표 주장·불량률 개선 수치 없음) — 검출 위치가 보정 설비로 전달되는 방식이어서, 커피 포장에 적용할 때도 검사 결과를 포장기 호기·밀봉 위치와 연결해야 반복 결함의 원인을 좁힐 수 있습니다.",
+          "links": [
+            {
+              "label": "뉴데일리",
+              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350119.html"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[12/04 01:45] AMA, 팔레트 컨베이어 막힘을 영상으로 기록하는 AI 공개(발표 주장·정량 성과 없음) — 막힌 시각과 지속시간을 영상으로 남기므로, 커피 포장 이송라인에서도 PLC 정지 로그와 영상을 맞춰 보면 작업자 개입과 설비 자체 정지를 구분할 수 있습니다. [AMA 공시](https://webdisclosure.com/press-release/ama-corporation-epa-alama-ama-unveils-xperteye-monitoring-station-bringing-artificial-intelligence-to-industrial-performance-tDZf5V2YJdg)\n[12/03 15:00] 중기부, 2027년 중소제조 피지컬 AI 실증 예산 1,728억 원 신설(정량 성과 없음) — 수작업 공정과 위험·유해 공정 실증에 각각 400억 원이 배정돼, 커피 포장 후 박스 적재처럼 작업 범위와 반복 횟수가 명확한 공정부터 현장 실증 후보로 검토할 수 있습니다. [뉴스1](https://news1.kr/industry/sb-founded/6375144)\n[12/03 14:00] 창원 삼송, 2026년 9월 양산을 시작한 AI 조립라인의 불량률이 기존 1.04%에서 0.34%로 하락 — 조립 전 규격이 다른 볼트를 걸러내고 조립 후 다시 검사한 사례로, 커피 포장에서도 투입 전 자재 규격과 밀봉 후 외관을 나눠 검사하면 불량이 유입된 단계를 좁힐 수 있습니다. [전자신문](https://www.etnews.com/20261202000533)\n[12/03 12:56] 중국 완샹 정밀공장, 휠허브 베어링을 0.5초마다 AI로 검사하고 불량품 자동 배출 — 개별 불량품은 바로 빼내되 라인 정지는 사람이 승인하는 구조여서, 커피 포장에서도 단품 배출과 반복 불량에 따른 라인 정지의 판단 기준을 분리할 수 있습니다. [CGTN](https://news.cgtn.com/news/2026-12-03/As-AI-makes-decisions-for-factories-who-keeps-it-in-check--1SzgfOwElig/share_amp.html)\n[12/03 11:20] 현대차 울산EV공장 준공, 차체 표면의 약 15㎛ 결함을 비전으로 검출해 자동 보정(발표 주장·불량률 개선 수치 없음) — 검출 위치가 보정 설비로 전달되는 방식이어서, 커피 포장에 적용할 때도 검사 결과를 포장기 호기·밀봉 위치와 연결해야 반복 결함의 원인을 좁힐 수 있습니다. [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350119.html)"
+    },
+    {
+      "id": "maintenance-automation-2026-12-04_00-09-22",
+      "category": "maintenance-automation",
+      "category_label": "설비보전·자동화",
+      "date": "2026-12-04",
+      "time": "09:09",
+      "published_at": "2026-12-04T00:09:21+00:00",
+      "items": [
+        {
+          "text": "[12/04 06:03] Tractian, 독립 정비관리시스템 대신 기존 시스템과 작업지시를 양방향 연동(발표 주장·정량 성과 없음) — 작업자가 남긴 조치 결과를 진단 쪽으로 다시 보내는 구조라, 진공펌프 경보에 실제 점검 결과와 교체 부품을 같은 설비 번호로 연결하면 반복 경보를 판별할 근거가 쌓입니다.",
+          "links": [
+            {
+              "label": "Tractian 발표·Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/ai/articles/tractian-connects-multimodal-asset-health-210300714.html"
+            }
+          ]
+        },
+        {
+          "text": "[12/04 04:49] 로크웰·엔비디아, 외부 클라우드 없이 산업용 PC에서 PLC 코드 생성 시연(발표 주장·정량 성과 없음) — Studio 5000과 함께 로컬에서 초안을 만드는 구조라, 우리 현장에서는 PLC 프로그램을 외부로 보내지 않으면서도 실제 설비 반영 전에 시뮬레이션과 인터록 검증을 분리해 진행할 수 있습니다.",
+          "links": [
+            {
+              "label": "로크웰 오토메이션",
+              "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 21:03] 영국 Natures Way Foods, 식품공장 4곳의 설비 약 1만 5,000개 정비 기록 통합 추진(2027년 도입 계획·정량 성과 없음) — 작업 일정과 예비품 재고를 설비별로 묶기 때문에, 냉동 압축기 정기 점검 전에 필요한 부품이 있는지 확인해 계획정비가 부품 대기로 밀리는 일을 줄일 수 있습니다.",
+          "links": [
+            {
+              "label": "IN Food",
+              "url": "https://in-food.co.uk/natures-way-foods-digitalises-maintenance-across-four-factories/"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 17:01] Innovapptive·AssetWatch, 상태진단과 정비 작업지시 연계 추진(발표 주장·정량 성과 없음) — 진동·온도·전기·오일 분석을 전문가가 검토한 뒤 정비 업무에 넘기는 방식이어서, 압축기 경보에 점검 근거를 붙여 두면 교대조가 우선 확인할 설비를 정하기 쉬워집니다.",
+          "links": [
+            {
+              "label": "양사 공동 발표",
+              "url": "https://www.prnewswire.com/news-releases/innovapptive-and-assetwatch-announce-strategic-partnership-to-advance-predictive-maintenance-and-frontline-execution-302956331.html"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 13:44] 삼부시스템, PLC 운전값과 고장·정비 이력을 연결하는 Previon 공개(발표 주장·정량 성과 없음) — 예지보전에 충분한 이력 축적이 전제되므로, CONRAD 500 XL의 챔버 압력과 냉동기 가동·정지 이력을 운전 단계별로 남겨 정상 전환과 반복 이상을 구분할 수 있게 해야 합니다.",
+          "links": [
+            {
+              "label": "전자신문",
+              "url": "https://www.etnews.com/20261203000252"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[12/04 06:03] Tractian, 독립 정비관리시스템 대신 기존 시스템과 작업지시를 양방향 연동(발표 주장·정량 성과 없음) — 작업자가 남긴 조치 결과를 진단 쪽으로 다시 보내는 구조라, 진공펌프 경보에 실제 점검 결과와 교체 부품을 같은 설비 번호로 연결하면 반복 경보를 판별할 근거가 쌓입니다. [Tractian 발표·Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/tractian-connects-multimodal-asset-health-210300714.html)\n[12/04 04:49] 로크웰·엔비디아, 외부 클라우드 없이 산업용 PC에서 PLC 코드 생성 시연(발표 주장·정량 성과 없음) — Studio 5000과 함께 로컬에서 초안을 만드는 구조라, 우리 현장에서는 PLC 프로그램을 외부로 보내지 않으면서도 실제 설비 반영 전에 시뮬레이션과 인터록 검증을 분리해 진행할 수 있습니다. [로크웰 오토메이션](https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html)\n[12/03 21:03] 영국 Natures Way Foods, 식품공장 4곳의 설비 약 1만 5,000개 정비 기록 통합 추진(2027년 도입 계획·정량 성과 없음) — 작업 일정과 예비품 재고를 설비별로 묶기 때문에, 냉동 압축기 정기 점검 전에 필요한 부품이 있는지 확인해 계획정비가 부품 대기로 밀리는 일을 줄일 수 있습니다. [IN Food](https://in-food.co.uk/natures-way-foods-digitalises-maintenance-across-four-factories/)\n[12/03 17:01] Innovapptive·AssetWatch, 상태진단과 정비 작업지시 연계 추진(발표 주장·정량 성과 없음) — 진동·온도·전기·오일 분석을 전문가가 검토한 뒤 정비 업무에 넘기는 방식이어서, 압축기 경보에 점검 근거를 붙여 두면 교대조가 우선 확인할 설비를 정하기 쉬워집니다. [양사 공동 발표](https://www.prnewswire.com/news-releases/innovapptive-and-assetwatch-announce-strategic-partnership-to-advance-predictive-maintenance-and-frontline-execution-302956331.html)\n[12/03 13:44] 삼부시스템, PLC 운전값과 고장·정비 이력을 연결하는 Previon 공개(발표 주장·정량 성과 없음) — 예지보전에 충분한 이력 축적이 전제되므로, CONRAD 500 XL의 챔버 압력과 냉동기 가동·정지 이력을 운전 단계별로 남겨 정상 전환과 반복 이상을 구분할 수 있게 해야 합니다. [전자신문](https://www.etnews.com/20261203000252)"
+    },
+    {
+      "id": "freeze-drying-equipment-2026-12-04_00-09-22",
+      "category": "freeze-drying-equipment",
+      "category_label": "동결건조·핵심 설비",
+      "date": "2026-12-04",
+      "time": "09:09",
+      "published_at": "2026-12-04T00:09:21+00:00",
+      "items": [
+        {
+          "text": "[12/04 02:23] 핀란드 테르바코스키 제지공장, 12MW 히트펌프로 유럽 대형 히트펌프상 수상 — 제지 폐열을 히트펌프와 증기 압축기로 끌어올려 시험에서 시간당 증기 20톤을 생산한 사례로, CONRAD 500 XL 냉동기 폐열도 회수 가능한 온도와 세정 온수 수요가 맞는 시간대를 함께 계측해야 활용 가능성을 판단할 수 있습니다.",
+          "links": [
+            {
+              "label": "Cooling Post",
+              "url": "https://www.coolingpost.com/world-news/ehpa-honours-the-best/"
+            }
+          ]
+        },
+        {
+          "text": "[12/04 01:01] 이중관 열교환기 해석에서 직사각 홈의 열성능계수가 매끈한 관보다 약 14.27% 높게 나타남 — 사다리꼴 홈은 열전달을 더 높여도 압력손실이 커 종합 성능이 떨어졌으므로, 우리 냉동 보조 열교환기를 비교할 때도 전후 차압과 펌프 동력을 함께 봐야 합니다.",
+          "links": [
+            {
+              "label": "Scienmag",
+              "url": "https://scienmag.com/simulations-show-rectangular-grooves-and-hybrid-nanofluids-maximize-heat-exchanger-performance/"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 23:15] 영국 ICL, 냉장 취급 공간을 1만 2,000ft²에서 2만 5,000ft²로 확장하고 2~10°C 독립 냉장실 5개 가동 — 전실이 상하차 때 따뜻하고 습한 공기의 유입을 줄이는 구조라, 커피 공장 저온구역에서도 문 개방 기록과 냉각코일 착상 시각을 대조하면 제상 부하의 원인을 좁힐 수 있습니다.",
+          "links": [
+            {
+              "label": "IN Food",
+              "url": "https://in-food.co.uk/icl-doubles-refrigerated-perishables-handling-capacity/"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 22:00] 슈투트가르트대 조사, 2026년 가을 공정열 전기화 기술 문항 응답 기업 459곳에서 히트펌프가 47%로 최다(설문 결과·운전 정량 성과 없음) — 전기저항 가열이나 전극보일러를 병용한 사례도 있어, 커피 공장에서는 냉동기 폐열로 세정수 예열을 맡길 구간과 기존 열원으로 최종 온도를 맞출 구간을 나눠 검토할 수 있습니다.",
+          "links": [
+            {
+              "label": "슈투트가르트대 발표·idw",
+              "url": "https://nachrichten.idw-online.de/2026/12/03/energy-efficiency-index-as-energy-prices-rise-energy-efficiency-is-once-again-gaining-importance-in-industry"
+            }
+          ]
+        },
+        {
+          "text": "[12/03 20:03] Busch, 건식·액봉식 진공펌프의 적용 조건 비교 공개(발표 주장·정량 성과 없음) — 건식 펌프는 유입 증기와 액적을 상류에서 안정적으로 분리해야 하므로, CONRAD 500 XL 펌프 교체 검토 시에는 정상 운전뿐 아니라 얼음 응축기 성능이 저하됐을 때의 펌프 입구 수분 부하도 확인할 근거가 됩니다.",
+          "links": [
+            {
+              "label": "Busch Group",
+              "url": "https://www.einpresswire.com/article/960461463/busch-experts-identify-where-plastics-manufacturers-can-safely-replace-liquid-ring-vacuum-pumps"
+            }
+          ]
+        }
+      ],
+      "raw_text": "[12/04 02:23] 핀란드 테르바코스키 제지공장, 12MW 히트펌프로 유럽 대형 히트펌프상 수상 — 제지 폐열을 히트펌프와 증기 압축기로 끌어올려 시험에서 시간당 증기 20톤을 생산한 사례로, CONRAD 500 XL 냉동기 폐열도 회수 가능한 온도와 세정 온수 수요가 맞는 시간대를 함께 계측해야 활용 가능성을 판단할 수 있습니다. [Cooling Post](https://www.coolingpost.com/world-news/ehpa-honours-the-best/)\n[12/04 01:01] 이중관 열교환기 해석에서 직사각 홈의 열성능계수가 매끈한 관보다 약 14.27% 높게 나타남 — 사다리꼴 홈은 열전달을 더 높여도 압력손실이 커 종합 성능이 떨어졌으므로, 우리 냉동 보조 열교환기를 비교할 때도 전후 차압과 펌프 동력을 함께 봐야 합니다. [Scienmag](https://scienmag.com/simulations-show-rectangular-grooves-and-hybrid-nanofluids-maximize-heat-exchanger-performance/)\n[12/03 23:15] 영국 ICL, 냉장 취급 공간을 1만 2,000ft²에서 2만 5,000ft²로 확장하고 2~10°C 독립 냉장실 5개 가동 — 전실이 상하차 때 따뜻하고 습한 공기의 유입을 줄이는 구조라, 커피 공장 저온구역에서도 문 개방 기록과 냉각코일 착상 시각을 대조하면 제상 부하의 원인을 좁힐 수 있습니다. [IN Food](https://in-food.co.uk/icl-doubles-refrigerated-perishables-handling-capacity/)\n[12/03 22:00] 슈투트가르트대 조사, 2026년 가을 공정열 전기화 기술 문항 응답 기업 459곳에서 히트펌프가 47%로 최다(설문 결과·운전 정량 성과 없음) — 전기저항 가열이나 전극보일러를 병용한 사례도 있어, 커피 공장에서는 냉동기 폐열로 세정수 예열을 맡길 구간과 기존 열원으로 최종 온도를 맞출 구간을 나눠 검토할 수 있습니다. [슈투트가르트대 발표·idw](https://nachrichten.idw-online.de/2026/12/03/energy-efficiency-index-as-energy-prices-rise-energy-efficiency-is-once-again-gaining-importance-in-industry)\n[12/03 20:03] Busch, 건식·액봉식 진공펌프의 적용 조건 비교 공개(발표 주장·정량 성과 없음) — 건식 펌프는 유입 증기와 액적을 상류에서 안정적으로 분리해야 하므로, CONRAD 500 XL 펌프 교체 검토 시에는 정상 운전뿐 아니라 얼음 응축기 성능이 저하됐을 때의 펌프 입구 수분 부하도 확인할 근거가 됩니다. [Busch Group](https://www.einpresswire.com/article/960461463/busch-experts-identify-where-plastics-manufacturers-can-safely-replace-liquid-ring-vacuum-pumps)"
+    },
     {
       "id": "manufacturing-ai-2026-12-03_00-07-50",
       "category": "manufacturing-ai",
